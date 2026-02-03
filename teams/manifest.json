@@ -1,0 +1,68 @@
+{
+  "$schema": "https://developer.microsoft.com/en-us/json-schemas/teams/v1.16/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.16",
+  "version": "1.0.0",
+  "id": "cf4cef63-c0b2-4d53-b36c-ac51d22d2648",
+  "packageName": "com.gennadiyfurduy.shtr",
+  "developer": {
+    "name": "Gennadiy Furduy",
+    "websiteUrl": "https://gennadiyfurduy.github.io/shtr",
+    "privacyUrl": "https://gennadiyfurduy.github.io/shtr",
+    "termsOfUseUrl": "https://gennadiyfurduy.github.io/shtr"
+  },
+  "name": {
+    "short": "Shlyokavitsa",
+    "full": "Shlyokavitsa to Cyrillic Translator"
+  },
+  "description": {
+    "short": "Convert Bulgarian Shlyokavitsa to Cyrillic.",
+    "full": "A simple translator that converts Bulgarian Shlyokavitsa (Latin + numbers) to Cyrillic in real time."
+  },
+  "icons": {
+    "outline": "outline.png",
+    "color": "color.png"
+  },
+  "staticTabs": [
+    {
+      "entityId": "shlyokavitsa-translator",
+      "name": "Translator",
+      "contentUrl": "https://localhost:3000/teams-tab/index.html",
+      "websiteUrl": "https://localhost:3000/teams-tab/index.html",
+      "scopes": ["personal"]
+    }
+  ],
+  "bots": [
+    {
+      "botId": "a7ee9a79-ed9f-4c14-be3a-7cad77dc56e6",
+      "scopes": ["personal", "team", "groupchat"],
+      "supportsFiles": false,
+      "isNotificationOnly": false
+    }
+  ],
+  "composeExtensions": [
+    {
+      "botId": "a7ee9a79-ed9f-4c14-be3a-7cad77dc56e6",
+      "canUpdateConfiguration": false,
+      "commands": [
+        {
+          "id": "translateMessage",
+          "type": "action",
+          "title": "Translate to Cyrillic",
+          "description": "Translate a message from Shlyokavitsa to Cyrillic",
+          "fetchTask": false
+        }
+      ],
+      "messageHandlers": [
+        {
+          "type": "context",
+          "value": {
+            "domains": []
+          }
+        }
+      ]
+    }
+  ],
+  "validDomains": [
+    "localhost"
+  ]
+}

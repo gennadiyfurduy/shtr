@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shlyokavitsa to Cyrillic (Teams Tab)</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Шльокавица → Кирилица</h1>
+            <p class="subtitle">Microsoft Teams Tab</p>
+        </header>
+
+        <main class="translator">
+            <div class="panel input-panel">
+                <div class="panel-header">
+                    <label for="input">Shlyokavitsa (Latin)</label>
+                    <button id="clear-btn" class="btn btn-secondary" title="Clear">Clear</button>
+                </div>
+                <textarea id="input" placeholder="Type in Shlyokavitsa... (e.g., zdravei, 4ao, blagodarya)"></textarea>
+            </div>
+
+            <div class="panel output-panel">
+                <div class="panel-header">
+                    <label for="output">Кирилица (Cyrillic)</label>
+                    <button id="copy-btn" class="btn btn-primary" title="Copy to clipboard">Copy</button>
+                </div>
+                <textarea id="output" readonly placeholder="Cyrillic output will appear here..."></textarea>
+                <div id="copy-feedback" class="copy-feedback">Copied!</div>
+            </div>
+        </main>
+
+        <section class="reference">
+            <h2>Quick Reference</h2>
+            <div class="reference-tables">
+                <div class="reference-table">
+                    <h3>Numbers</h3>
+                    <table>
+                        <tr><td>4</td><td>→</td><td>ч</td></tr>
+                        <tr><td>6</td><td>→</td><td>ш</td></tr>
+                    </table>
+                </div>
+                <div class="reference-table">
+                    <h3>Multi-character</h3>
+                    <table>
+                        <tr><td>sht</td><td>→</td><td>щ</td></tr>
+                        <tr><td>zh</td><td>→</td><td>ж</td></tr>
+                        <tr><td>ch</td><td>→</td><td>ч</td></tr>
+                        <tr><td>sh</td><td>→</td><td>ш</td></tr>
+                        <tr><td>ts</td><td>→</td><td>ц</td></tr>
+                        <tr><td>yu</td><td>→</td><td>ю</td></tr>
+                        <tr><td>ya</td><td>→</td><td>я</td></tr>
+                    </table>
+                </div>
+                <div class="reference-table">
+                    <h3>Special Letters</h3>
+                    <table>
+                        <tr><td>j</td><td>→</td><td>й</td></tr>
+                        <tr><td>y</td><td>→</td><td>ъ</td></tr>
+                        <tr><td>c</td><td>→</td><td>ц</td></tr>
+                        <tr><td>h</td><td>→</td><td>х</td></tr>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>Type in Latin letters and numbers to convert to Bulgarian Cyrillic</p>
+        </footer>
+    </div>
+
+    <script src="js/mappings.js"></script>
+    <script src="js/translator.js"></script>
+</body>
+</html>
