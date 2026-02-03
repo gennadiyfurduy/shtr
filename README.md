@@ -1,78 +1,60 @@
-# Shlyokavitsa to Bulgarian Cyrillic Translator
+# Шльокавица → Кирилица
 
-A static web app that converts Bulgarian Shlyokavitsa (Latin letters + numbers) to proper Cyrillic script.
+[![GitHub Pages](https://img.shields.io/badge/demo-live-brightgreen)](https://gennadiyfurduy.github.io/shtr)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+A simple web tool that converts Bulgarian **Shlyokavitsa** (Latin + numbers) to Cyrillic — instantly, in your browser.
+
+> **[Try it live →](https://gennadiyfurduy.github.io/shtr)**
+
+---
 
 ## What is Shlyokavitsa?
 
-Shlyokavitsa (Шльокавица) is an informal transliteration system used by Bulgarians to write in Latin characters when Cyrillic keyboards are unavailable. It uses:
-- Standard Latin letters mapped to their Cyrillic equivalents
-- Numbers that resemble or relate to Cyrillic letters (e.g., 4 → ч, 6 → ш)
-- Multi-character combinations for sounds without direct Latin equivalents
+**Shlyokavitsa** (Шльокавица) is how Bulgarians write when they don't have a Cyrillic keyboard. It mixes Latin letters with numbers:
+
+```
+zdravei  →  здравей
+4ao      →  чао
+6est     →  шест
+```
+
+The numbers `4` and `6` represent **ч** and **ш** because "четири" (4) and "шест" (6) start with those letters.
+
+---
 
 ## Features
 
-- **Real-time translation** - converts as you type
-- **Case preservation** - maintains uppercase/lowercase
-- **Copy to clipboard** - one-click copying of translated text
-- **Mobile responsive** - works on all device sizes
-- **Quick reference** - built-in mapping tables
+- **Real-time** — translates as you type
+- **Smart** — handles multi-character sequences (`sh`→ш, `zh`→ж, `sht`→щ)
+- **Case-aware** — `Zdravei` → `Здравей`
+- **Mobile-friendly** — responsive design
+- **No server** — runs entirely in your browser
 
-## Transliteration Rules
+---
 
-### Numbers
-| Input | Output | Reason |
-|-------|--------|--------|
-| 4 | ч | "четири" (four) starts with ч |
-| 6 | ш | "шест" (six) starts with ш |
+## Mappings
 
-### Multi-character Sequences
-| Input | Output |
-|-------|--------|
-| sht | щ |
-| zh | ж |
-| ch | ч |
-| sh | ш |
-| ts | ц |
-| yu | ю |
-| ya | я |
+| Numbers | Multi-char | Special |
+|---------|------------|---------|
+| `4` → ч | `sht` → щ | `j` → й |
+| `6` → ш | `zh` → ж  | `y` → ъ |
+|         | `ch` → ч  | `c` → ц |
+|         | `sh` → ш  | `h` → х |
+|         | `ts` → ц  |         |
+|         | `yu` → ю  |         |
+|         | `ya` → я  |         |
 
-### Single Letters
-Standard mapping: a→а, b→б, v→в, g→г, d→д, e→е, z→з, i→и, k→к, l→л, m→м, n→н, o→о, p→п, r→р, s→с, t→т, u→у, f→ф, h→х, c→ц, j→й, y→ъ
+All other Latin letters map to their standard Cyrillic equivalents (a→а, b→б, v→в, etc.)
 
-## Examples
+---
 
-| Input | Output |
-|-------|--------|
-| zdravei | здравей |
-| 4ao | чао |
-| 6est | шест |
-| Zdravei | Здравей |
-| blagodarya | благодаря |
+## Run Locally
 
-## Usage
+Just open `index.html` in any browser. No build step, no dependencies.
 
-### Local Development
-Simply open `index.html` in a web browser.
-
-### GitHub Pages Deployment
-1. Push to GitHub repository
-2. Go to Settings → Pages
-3. Select source: main branch, root folder
-4. Site will be available at `https://<username>.github.io/shtr`
-
-## File Structure
-
-```
-shtr/
-├── index.html          # Main HTML with input/output UI
-├── css/
-│   └── style.css       # Responsive styling (Bulgarian flag colors)
-├── js/
-│   ├── mappings.js     # Transliteration mapping tables
-│   └── translator.js   # Translation algorithm + UI handling
-└── README.md           # This file
-```
+---
 
 ## License
 
-MIT License - feel free to use and modify.
+MIT
